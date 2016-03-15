@@ -57,9 +57,8 @@ Welcome to the BlackJack wiki!
 | ValidChecksum | Based on the checksum sent with the ping - The function returns 1 for valid pings and 2 for invalid pings. If the pingurl does not contain checksum (h) parameter or in case of error, the function returns 3. Also the default value for validchecksum is 0. |
 | GeoNameID | Geoname ID from Maxmind (available only in GeoIP 2). A unique identifier for the network's location as specified by GeoNames database. This ID can be used to look up the location information in the
 Location file. |
-| Timezone | Timezone, stored as offset from UTC. The timezone is associated with the location and it is extracted from Maxmind in the form of ""America/New_York"". We then transform it to be # hours offset (plus or
-minus). For example, ""America/New_York"" will be mapped to -5 normally and to -4 when DST is
-in effect in US. |
+| Timezone | Timezone, stored as offset from UTC. The timezone is associated with the location and it is extracted from Maxmind in the form of "America/New_York". We then transform it to be # hours offset (plus or
+minus). For example, ""America/New_York"" will be mapped to -5 normally and to -4 when DST is in effect in US. |
 | Region | Extracted from maxmind and corresponds to subdivision in GeoIP2. This corresponds to Subdivisions which have been given ISO 3166-2 codes. For example, in the United States, maxmind only provides a single level of subdivision data, corresponding to US states. But for the United Kindgdom, maxmind may provide two levels.
 The first level is the country (England, Scotland, Wales) or province (Norhtern Ireland). The second level may
 be a county, a London borough, a unitary authority, council area, etc. |
