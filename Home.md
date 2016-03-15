@@ -1,8 +1,14 @@
 Welcome to the BlackJack wiki!
 
-*Test*
+*Avro Schema for Ping contains the following fields*
+***
 
-| Command | Description |
+| Name | Description |
 | --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| IP | IP Address from the referrer |
+| DateGMTISO | UTC Date and Time |
+| PingURL | Full contents of the URL sent as the ping |
+| ReferrerURL | ReferrerURL |
+| Path | Endpoint the ping hits |
+| UserAgent | User Agent String |
+| UrlParameters | Contains the full record in a map field - access via urlparameters["param"] |
